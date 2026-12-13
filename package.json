@@ -1,0 +1,37 @@
+{
+  "name": "ak1ra-app",
+  "version": "1.0.0",
+  "description": "Ak1rA desktop app",
+  "main": "main.js",
+  "desktopName": "com.ak1ra.app",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Giuseppe",
+    "email": "giuseppedimartino86@gmail.com"
+  },
+  "homepage": "https://music.ak1ra.de5.net/",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.ak1ra.app",
+    "productName": "Ak1rA",
+    "linux": {
+      "target": ["rpm", "AppImage"],
+      "category": "Utility",
+      "icon": "icon.png",
+      "maintainer": "Giuseppe <giuseppedimartino86@gmail.com>"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
