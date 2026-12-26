@@ -12,7 +12,7 @@ function createWindow () {
     }
   })
 
-  win.loadURL('https://music.ak1ra.de5.net/')
+  win.loadURL('https://music.zhaarey.cn/')
 
   // Ascolta l'evento di download
   win.webContents.session.on('will-download', (event, item, webContents) => {
